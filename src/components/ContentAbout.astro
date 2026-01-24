@@ -13,26 +13,21 @@ interface TechStack {
    frontend: string[];
 };
 
-type ContactType = 'github' | 'twitter' | 'linkedIn' | 'xing' | 'email';
+type ContactType = 'github' | 'linkedIn' | 'email';
 
 const techStack: TechStack = {
     devOps: [
         'GitLab',
         'GitHub',
-        'Cloudflare',
         'Docker'
     ],
     frontend: [
-        'Angular',
         'JavaScript',
         'TypeScript',
         'TailwindCSS',
-        'PrimeNG',
         'Astro',
-        'Ionic',
-        'Stencil',
-        'Capacitor',
-        'SCSS',
+        'React',
+        'Svelte',
         'Markdown',
         'WordPress'
     ],
@@ -40,17 +35,16 @@ const techStack: TechStack = {
         'Supabase',
         'Node.js',
         'Bun',
-        'Deno',
+        'Flask',
+        'Django',
         'PostgreSQL',
-        'MySQL',
-        'S3 Storage',
-        'Resend'
+        'MongoDB'
     ]
 };
 
 // Developer profile
 const me: Developer = {
-    name: 'Dejan Vi.',
+    name: 'Abhyudaya Gupta.',
     skills: [
         ...techStack.devOps,
         ...techStack.backend,
@@ -62,7 +56,6 @@ const me: Developer = {
         'Privacy',
         'Performance',
         'Self-Hosting',
-        'Networking'
     ]
 };
 
@@ -70,17 +63,13 @@ const me: Developer = {
 const contact = (type: ContactType): string => {
     switch (type) {
         case 'github':
-            return 'https://github.com/devidevio';
-        case 'twitter':
-            return 'https://x.com/devidev_io';
+            return 'https://github.com/AbhyudayaGup';
         case 'linkedIn':
-            return 'https://www.linkedin.com/in/dejan-vi';
-        case 'xing':
-            return 'https://www.xing.com/profile/Dejan_Vintonjiv';
+            return 'https://www.linkedin.com/in/abhyudaya-gupta-6b7594378/';
         case 'email':
-            return 'hi@devidev.io';
+            return 'abhyudaya.gupta.ag@gmail.com';
         default:
-            return 'Send fax.';
+            return 'Send msg.';
     }
 };
 
